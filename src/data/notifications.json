@@ -1,0 +1,6 @@
+[
+  { "id": "NTF-001", "title": "Road project update", "body": "Kibera Road Construction moved to 75% completion after drainage works passed inspection.", "type": "Project", "time": "Today, 9:10 AM", "unread": true },
+  { "id": "NTF-002", "title": "Scholarship deadline approaching", "body": "Google Africa Developer Scholarship closes on 31 Aug 2026.", "type": "Opportunity", "time": "Yesterday", "unread": true },
+  { "id": "NTF-003", "title": "Report status changed", "body": "Broken street light on Kikuyu Road is now in progress.", "type": "Report", "time": "2 days ago", "unread": false },
+  { "id": "NTF-004", "title": "New economy brief", "body": "June inflation simulation and spending breakdown are available in Economy & Country.", "type": "Economy", "time": "4 days ago", "unread": false }
+]

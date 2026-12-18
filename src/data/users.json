@@ -1,0 +1,19 @@
+[
+  {
+    "id": "USR-001",
+    "firstName": "Manna",
+    "lastName": "Ibrahim",
+    "email": "manna@example.com",
+    "county": "Nairobi",
+    "constituency": "Lang'ata",
+    "savedOpportunities": ["opp-001", "opp-002", "opp-003"],
+    "savedPoliticians": ["POL-001", "POL-007", "POL-014"],
+    "savedReports": ["RPT-1042", "RPT-1044"],
+    "activity": [
+      "Saved Google Africa Developer Scholarship",
+      "Followed Kibera Road Construction",
+      "Submitted street light report",
+      "Viewed national budget utilization"
+    ]
+  }
+]

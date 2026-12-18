@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #101828;
+  background: #f8fafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.premium-card {
+  @apply rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-200;
+}
+
+.premium-card:hover {
+  @apply -translate-y-0.5 shadow-soft;
+}
+
+.dark-surface {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(7, 148, 85, 0.2), transparent 26%),
+    radial-gradient(circle at 80% 10%, rgba(23, 92, 211, 0.22), transparent 30%),
+    #0f172a;
+}

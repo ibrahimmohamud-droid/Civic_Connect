@@ -1,0 +1,6 @@
+[
+  { "id": "opp-001", "title": "Google Africa Developer Scholarship", "type": "Scholarship", "provider": "Google Africa & Andela", "county": "National", "deadline": "31 Aug 2026" },
+  { "id": "opp-002", "title": "Youth Enterprise Development Fund", "type": "Grant", "provider": "Ministry of Youth Affairs", "county": "All counties", "deadline": "15 Jul 2026" },
+  { "id": "opp-003", "title": "Nairobi County Digital Internship", "type": "Internship", "provider": "Nairobi City County", "county": "Nairobi", "deadline": "30 Jun 2026" },
+  { "id": "opp-004", "title": "Rural Health Supply Tender", "type": "Tender", "provider": "Kenya Medical Supplies Authority", "county": "National", "deadline": "12 Sep 2026" }
+]

@@ -1,0 +1,28 @@
+{
+  "latest": [
+    { "label": "Active government projects", "value": "1,284", "change": "+6.8% this quarter", "trend": "up", "category": "projects" },
+    { "label": "Completed projects", "value": "438", "change": "+42 since January", "trend": "up", "category": "projects" },
+    { "label": "Corruption cases reported", "value": "2,913", "change": "71% under review", "trend": "up", "category": "accountability" },
+    { "label": "Citizen reports submitted", "value": "84,520", "change": "+12.4% this month", "trend": "up", "category": "community" },
+    { "label": "Unemployment rate", "value": "9.7%", "change": "-0.4 pts year over year", "trend": "down", "category": "economy" },
+    { "label": "Inflation rate", "value": "5.2%", "change": "+0.6 pts month over month", "trend": "up", "category": "economy" },
+    { "label": "GDP growth", "value": "5.4%", "change": "+0.3 pts forecast revision", "trend": "up", "category": "economy" },
+    { "label": "Budget utilization", "value": "68%", "change": "KSh 2.1T disbursed", "trend": "up", "category": "budget" },
+    { "label": "Public satisfaction score", "value": "61/100", "change": "+5 points since last survey", "trend": "up", "category": "community" }
+  ],
+  "nationalTrend": [
+    { "month": "Jan", "projects": 1090, "reports": 64200, "satisfaction": 54, "budget": 52 },
+    { "month": "Feb", "projects": 1138, "reports": 68100, "satisfaction": 56, "budget": 55 },
+    { "month": "Mar", "projects": 1175, "reports": 71300, "satisfaction": 57, "budget": 59 },
+    { "month": "Apr", "projects": 1210, "reports": 76200, "satisfaction": 59, "budget": 63 },
+    { "month": "May", "projects": 1248, "reports": 80400, "satisfaction": 60, "budget": 66 },
+    { "month": "Jun", "projects": 1284, "reports": 84520, "satisfaction": 61, "budget": 68 }
+  ],
+  "countySnapshot": [
+    { "county": "Nairobi", "projects": 126, "reports": 18420, "satisfaction": 58 },
+    { "county": "Mombasa", "projects": 78, "reports": 9020, "satisfaction": 63 },
+    { "county": "Kisumu", "projects": 64, "reports": 7130, "satisfaction": 60 },
+    { "county": "Nakuru", "projects": 91, "reports": 8560, "satisfaction": 62 },
+    { "county": "Uasin Gishu", "projects": 56, "reports": 4910, "satisfaction": 66 }
+  ]
+}

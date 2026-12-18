@@ -1,0 +1,6 @@
+[
+  { "id": "RPT-1042", "title": "Broken street light", "category": "Street Lighting", "county": "Nairobi", "status": "In Progress", "priority": "Medium" },
+  { "id": "RPT-1043", "title": "Blocked drainage channel", "category": "Drainage", "county": "Nairobi", "status": "In Review", "priority": "High" },
+  { "id": "RPT-1044", "title": "Illegal dumping beside school", "category": "Waste Management", "county": "Nairobi", "status": "Submitted", "priority": "High" },
+  { "id": "RPT-1045", "title": "Potholes near clinic entrance", "category": "Road Damage", "county": "Nairobi", "status": "Resolved", "priority": "Low" }
+]

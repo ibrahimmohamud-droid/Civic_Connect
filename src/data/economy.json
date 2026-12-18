@@ -1,0 +1,63 @@
+{
+  "indicators": [
+    { "label": "GDP Growth", "value": "5.4%", "change": "+0.3 pts", "trend": "up" },
+    { "label": "Inflation", "value": "5.2%", "change": "+0.6 pts", "trend": "up" },
+    { "label": "Exchange Rate", "value": "KSh 129.40 / USD", "change": "stable range", "trend": "flat" },
+    { "label": "National Debt", "value": "KSh 10.9T", "change": "+3.1% year to date", "trend": "up" },
+    { "label": "Employment Rate", "value": "90.3%", "change": "+0.4 pts", "trend": "up" },
+    { "label": "Cost of Living", "value": "142.8 index", "change": "+1.2 monthly", "trend": "up" },
+    { "label": "Fuel Prices", "value": "KSh 193/L", "change": "-KSh 4", "trend": "down" },
+    { "label": "Food Prices", "value": "117.5 index", "change": "+0.8 monthly", "trend": "up" }
+  ],
+  "spending": [
+    { "sector": "Education", "amount": 628, "share": 24 },
+    { "sector": "Health", "amount": 414, "share": 16 },
+    { "sector": "Infrastructure", "amount": 732, "share": 28 },
+    { "sector": "Agriculture", "amount": 186, "share": 7 },
+    { "sector": "ICT", "amount": 119, "share": 5 },
+    { "sector": "Social Protection", "amount": 238, "share": 9 },
+    { "sector": "Security", "amount": 296, "share": 11 }
+  ],
+  "history": [
+    { "year": "2020", "gdp": -0.3, "inflation": 5.4, "debt": 7.1, "employment": 86.8 },
+    { "year": "2021", "gdp": 7.6, "inflation": 6.1, "debt": 8.2, "employment": 88.1 },
+    { "year": "2022", "gdp": 4.9, "inflation": 7.7, "debt": 9.1, "employment": 88.7 },
+    { "year": "2023", "gdp": 5.6, "inflation": 7.1, "debt": 10.0, "employment": 89.2 },
+    { "year": "2024", "gdp": 5.0, "inflation": 6.3, "debt": 10.5, "employment": 89.7 },
+    { "year": "2025", "gdp": 5.4, "inflation": 5.2, "debt": 10.9, "employment": 90.3 }
+  ],
+  "policyScenarios": [
+    {
+      "title": "Increase education spending",
+      "description": "A simulated 12% increase in classroom, teacher training, and digital learning investment.",
+      "confidence": 74,
+      "risk": "Medium",
+      "opportunity": "Higher literacy and long-term workforce productivity",
+      "effect": "+2.1 literacy index points over five years"
+    },
+    {
+      "title": "Reduce public debt growth",
+      "description": "A simulated fiscal discipline scenario that slows net new borrowing while protecting social spending.",
+      "confidence": 68,
+      "risk": "Medium",
+      "opportunity": "Lower debt servicing pressure and more predictable budgets",
+      "effect": "-4.8% projected debt service share by 2029"
+    },
+    {
+      "title": "Higher infrastructure investment",
+      "description": "A simulated shift toward roads, energy reliability, water systems, and logistics corridors.",
+      "confidence": 71,
+      "risk": "High",
+      "opportunity": "Reduced transport costs and faster access to markets",
+      "effect": "+1.4 projected productivity index points"
+    },
+    {
+      "title": "Targeted tax compliance reform",
+      "description": "A simulated compliance-first approach using simplified filing, digital receipts, and reduced leakage.",
+      "confidence": 63,
+      "risk": "Low",
+      "opportunity": "Higher revenue without broad headline rate increases",
+      "effect": "+6.2% projected domestic revenue"
+    }
+  ]
+}

@@ -1,0 +1,936 @@
+[
+  {
+    "id": "POL-000",
+    "name": "William Samoei Ruto",
+    "county": "National",
+    "constituency": "Kenya",
+    "party": "United Democratic Alliance",
+    "position": "President of Kenya",
+    "popularity": 95,
+    "approval": 58,
+    "education": [
+      "PhD Plant Ecology, University of Nairobi",
+      "MSc Plant Ecology, University of Nairobi",
+      "BSc Botany and Zoology, University of Nairobi"
+    ],
+    "previousPositions": [
+      "Deputy President of Kenya",
+      "Member of Parliament for Eldoret North",
+      "Minister for Higher Education",
+      "Minister for Agriculture"
+    ],
+    "biography": "William Samoei Ruto is a Kenyan politician serving as President of Kenya. This presentation profile is included as a recognizable public figure example and is written in a neutral civic-record style.",
+    "promisesMade": [
+      "Advance the bottom-up economic transformation agenda",
+      "Expand affordable housing",
+      "Support digital jobs and youth employment",
+      "Strengthen agricultural productivity"
+    ],
+    "achievements": [
+      "Expanded national conversation on affordable housing and digital work",
+      "Promoted climate and green growth positioning for Kenya",
+      "Continued national infrastructure and service delivery programs"
+    ],
+    "failedPromises": [
+      "Cost-of-living pressure remains a major public concern",
+      "Some job creation and affordability targets remain debated by citizens and analysts"
+    ],
+    "billsSponsored": [
+      "National policy agenda tracked through government legislative programs"
+    ],
+    "projectsCompleted": 12,
+    "comments": [
+      "Recognizable national profile for demonstration.",
+      "Records should be reviewed with verified public sources before any real deployment."
+    ],
+    "sources": [
+      "The Presidency of Kenya public profile",
+      "Parliament of Kenya biography records",
+      "Independent budget and policy monitoring reports"
+    ]
+  },
+  {
+    "id": "POL-001",
+    "name": "Amina Wekesa",
+    "county": "Nairobi",
+    "constituency": "Westlands",
+    "party": "Civic Reform Alliance",
+    "position": "Member of Parliament",
+    "popularity": 89,
+    "approval": 64,
+    "education": [
+      "MA Public Policy, University of Nairobi",
+      "BA Economics, Kenyatta University"
+    ],
+    "previousPositions": [
+      "County Budget Committee Member",
+      "Urban Planning Research Fellow"
+    ],
+    "biography": "Amina Wekesa focuses on public finance transparency, youth employment, and service digitization in urban constituencies.",
+    "promisesMade": [
+      "Publish quarterly CDF spending",
+      "Upgrade three public libraries",
+      "Support youth coding labs"
+    ],
+    "achievements": [
+      "Published two constituency budget explainers",
+      "Opened a digital skills hub",
+      "Sponsored public procurement disclosure motion"
+    ],
+    "failedPromises": [
+      "Library upgrade timeline slipped by eight months"
+    ],
+    "billsSponsored": [
+      "Public Procurement Disclosure Bill",
+      "Youth Digital Skills Fund Amendment"
+    ],
+    "projectsCompleted": 8,
+    "comments": [
+      "Clear reporting on CDF spending.",
+      "Needs faster follow-through on library upgrades."
+    ],
+    "sources": [
+      "Parliament Hansard archive",
+      "Constituency project board",
+      "County budget office"
+    ]
+  },
+  {
+    "id": "POL-002",
+    "name": "Daniel Kiptoo",
+    "county": "Uasin Gishu",
+    "constituency": "Ainabkoi",
+    "party": "National Development Party",
+    "position": "Senator",
+    "popularity": 76,
+    "approval": 57,
+    "education": [
+      "LLB, Moi University",
+      "Diploma in Devolution Studies"
+    ],
+    "previousPositions": [
+      "County Legal Advisor",
+      "Ward Development Chair"
+    ],
+    "biography": "Daniel Kiptoo works on devolution oversight, agricultural value chains, and county revenue accountability.",
+    "promisesMade": [
+      "Audit stalled county projects",
+      "Expand milk cooling centers",
+      "Push county own-source revenue reforms"
+    ],
+    "achievements": [
+      "Tabled county audit questions",
+      "Supported cooperative training clinics"
+    ],
+    "failedPromises": [
+      "Milk cooling center expansion remains below target"
+    ],
+    "billsSponsored": [
+      "County Revenue Accountability Bill"
+    ],
+    "projectsCompleted": 5,
+    "comments": [
+      "Strong in oversight hearings.",
+      "Agriculture pledges need clearer timelines."
+    ],
+    "sources": [
+      "Senate committee records",
+      "County assembly reports",
+      "Agriculture cooperative registry"
+    ]
+  },
+  {
+    "id": "POL-003",
+    "name": "Grace Njeri Mwangi",
+    "county": "Nakuru",
+    "constituency": "Naivasha",
+    "party": "Green Growth Movement",
+    "position": "Governor",
+    "popularity": 84,
+    "approval": 69,
+    "education": [
+      "MBA Strategic Management",
+      "BSc Environmental Science"
+    ],
+    "previousPositions": [
+      "County Environment Executive",
+      "Tourism Board Director"
+    ],
+    "biography": "Grace Njeri Mwangi champions water access, lake conservation, tourism jobs, and transparent county procurement.",
+    "promisesMade": [
+      "Publish water project dashboards",
+      "Create 10,000 tourism jobs",
+      "Digitize county permits"
+    ],
+    "achievements": [
+      "Launched county permit portal",
+      "Completed six borehole rehabilitation projects"
+    ],
+    "failedPromises": [
+      "Tourism job creation is behind schedule"
+    ],
+    "billsSponsored": [
+      "County Climate Resilience Regulations"
+    ],
+    "projectsCompleted": 14,
+    "comments": [
+      "Permit digitization reduced office visits.",
+      "Youth employment outcomes need verification."
+    ],
+    "sources": [
+      "County performance report",
+      "Water department dashboard",
+      "Tourism sector brief"
+    ]
+  },
+  {
+    "id": "POL-004",
+    "name": "Hassan Ali Baraka",
+    "county": "Mombasa",
+    "constituency": "Mvita",
+    "party": "Coastal Unity Forum",
+    "position": "Member of Parliament",
+    "popularity": 73,
+    "approval": 55,
+    "education": [
+      "BA International Relations",
+      "Certificate in Maritime Logistics"
+    ],
+    "previousPositions": [
+      "Port Community Liaison",
+      "Youth Enterprise Trainer"
+    ],
+    "biography": "Hassan Ali Baraka focuses on maritime jobs, coastal schools, youth enterprise support, and public safety.",
+    "promisesMade": [
+      "Maritime internship pipeline",
+      "Upgrade two primary schools",
+      "Support beach safety units"
+    ],
+    "achievements": [
+      "Negotiated 120 internship placements",
+      "Funded classroom repairs"
+    ],
+    "failedPromises": [
+      "Beach safety equipment procurement delayed"
+    ],
+    "billsSponsored": [
+      "Blue Economy Skills Motion"
+    ],
+    "projectsCompleted": 6,
+    "comments": [
+      "Visible on port job issues.",
+      "Needs more public reporting on bursaries."
+    ],
+    "sources": [
+      "Parliament committee minutes",
+      "CDF project list",
+      "Maritime training institute reports"
+    ]
+  },
+  {
+    "id": "POL-005",
+    "name": "Peter Otieno",
+    "county": "Kisumu",
+    "constituency": "Kisumu Central",
+    "party": "People First Coalition",
+    "position": "County Assembly Speaker",
+    "popularity": 67,
+    "approval": 52,
+    "education": [
+      "MA Governance",
+      "BA Political Science"
+    ],
+    "previousPositions": [
+      "Civic Education Coordinator",
+      "Ward Representative"
+    ],
+    "biography": "Peter Otieno is known for assembly procedure reforms, citizen hearing days, and county service charters.",
+    "promisesMade": [
+      "Monthly public hearing calendar",
+      "Open committee voting records",
+      "Publish assembly attendance"
+    ],
+    "achievements": [
+      "Introduced hearing calendar",
+      "Digitized order papers"
+    ],
+    "failedPromises": [
+      "Attendance data is not yet consistently published"
+    ],
+    "billsSponsored": [
+      "Assembly Transparency Standing Order Reform"
+    ],
+    "projectsCompleted": 3,
+    "comments": [
+      "Public hearings are useful.",
+      "Attendance transparency still incomplete."
+    ],
+    "sources": [
+      "Assembly portal",
+      "Committee attendance logs",
+      "Civil society observer notes"
+    ]
+  },
+  {
+    "id": "POL-006",
+    "name": "Mary Chebet",
+    "county": "Bomet",
+    "constituency": "Sotik",
+    "party": "National Development Party",
+    "position": "Women Representative",
+    "popularity": 79,
+    "approval": 66,
+    "education": [
+      "BEd Science",
+      "Diploma in Community Health"
+    ],
+    "previousPositions": [
+      "Teacher",
+      "Community Health Program Lead"
+    ],
+    "biography": "Mary Chebet works on girls' education, maternal health access, and smallholder women enterprise programs.",
+    "promisesMade": [
+      "Expand sanitary dignity program",
+      "Mobile maternal clinics",
+      "Women cooperative grants"
+    ],
+    "achievements": [
+      "Distributed dignity kits to 42 schools",
+      "Piloted two mobile clinics"
+    ],
+    "failedPromises": [
+      "Cooperative grant reporting needs more detail"
+    ],
+    "billsSponsored": [
+      "Rural Maternal Access Motion"
+    ],
+    "projectsCompleted": 9,
+    "comments": [
+      "Strong education outreach.",
+      "Grant beneficiaries should be listed publicly."
+    ],
+    "sources": [
+      "NGAAF reports",
+      "County health office",
+      "School beneficiary lists"
+    ]
+  },
+  {
+    "id": "POL-007",
+    "name": "Brian Muriithi",
+    "county": "Meru",
+    "constituency": "Imenti North",
+    "party": "Civic Reform Alliance",
+    "position": "Member of Parliament",
+    "popularity": 81,
+    "approval": 62,
+    "education": [
+      "BSc Computer Science",
+      "Certificate in Public Finance"
+    ],
+    "previousPositions": [
+      "Technology Startup Founder",
+      "County Innovation Advisor"
+    ],
+    "biography": "Brian Muriithi advocates for digital government, open data, and technology-enabled agricultural extension.",
+    "promisesMade": [
+      "Open constituency dashboard",
+      "Digital farmer helpdesk",
+      "STEM scholarships"
+    ],
+    "achievements": [
+      "Launched project tracker",
+      "Sponsored 210 STEM bursaries"
+    ],
+    "failedPromises": [
+      "Farmer helpdesk has limited call coverage"
+    ],
+    "billsSponsored": [
+      "Open Public Data Bill"
+    ],
+    "projectsCompleted": 7,
+    "comments": [
+      "Dashboard is easy to inspect.",
+      "Helpdesk works only during office hours."
+    ],
+    "sources": [
+      "Constituency dashboard",
+      "Bursary committee minutes",
+      "Parliament bill tracker"
+    ]
+  },
+  {
+    "id": "POL-008",
+    "name": "Fatuma Abdikadir",
+    "county": "Garissa",
+    "constituency": "Dadaab",
+    "party": "Frontier Equity Party",
+    "position": "Senator",
+    "popularity": 71,
+    "approval": 59,
+    "education": [
+      "MPH Public Health",
+      "BSc Nursing"
+    ],
+    "previousPositions": [
+      "County Health Director",
+      "Humanitarian Program Manager"
+    ],
+    "biography": "Fatuma Abdikadir focuses on health access, drought response, and equitable resource allocation for frontier counties.",
+    "promisesMade": [
+      "Drought response fund transparency",
+      "Upgrade rural dispensaries",
+      "Increase health worker retention"
+    ],
+    "achievements": [
+      "Pressed for drought fund reports",
+      "Supported five dispensary equipment grants"
+    ],
+    "failedPromises": [
+      "Health worker retention remains a persistent challenge"
+    ],
+    "billsSponsored": [
+      "Frontier Counties Health Equity Motion"
+    ],
+    "projectsCompleted": 5,
+    "comments": [
+      "Good command of health data.",
+      "Needs stronger action on staffing shortages."
+    ],
+    "sources": [
+      "Senate health committee",
+      "County health scorecard",
+      "Drought response bulletin"
+    ]
+  },
+  {
+    "id": "POL-009",
+    "name": "Joseph Karanja",
+    "county": "Kiambu",
+    "constituency": "Thika Town",
+    "party": "Enterprise Kenya Party",
+    "position": "Governor",
+    "popularity": 83,
+    "approval": 61,
+    "education": [
+      "MBA Finance",
+      "BCom Accounting"
+    ],
+    "previousPositions": [
+      "County Finance Executive",
+      "Manufacturing Association Chair"
+    ],
+    "biography": "Joseph Karanja emphasizes industrial parks, own-source revenue modernization, roads, and county service efficiency.",
+    "promisesMade": [
+      "One-stop business permits",
+      "Industrial access roads",
+      "Publish revenue dashboard"
+    ],
+    "achievements": [
+      "Reduced permit processing time",
+      "Completed two access roads"
+    ],
+    "failedPromises": [
+      "Revenue dashboard has quarterly gaps"
+    ],
+    "billsSponsored": [
+      "County Investment Facilitation Regulations"
+    ],
+    "projectsCompleted": 16,
+    "comments": [
+      "Business licensing is faster.",
+      "Revenue transparency should be continuous."
+    ],
+    "sources": [
+      "County finance report",
+      "Business permit portal",
+      "Road works inspection logs"
+    ]
+  },
+  {
+    "id": "POL-010",
+    "name": "Linet Achieng",
+    "county": "Homa Bay",
+    "constituency": "Rangwe",
+    "party": "People First Coalition",
+    "position": "Member of Parliament",
+    "popularity": 75,
+    "approval": 58,
+    "education": [
+      "BA Sociology",
+      "Diploma in Project Monitoring"
+    ],
+    "previousPositions": [
+      "NGO Program Officer",
+      "Community Water Board Chair"
+    ],
+    "biography": "Linet Achieng works on water access, school retention, and transparent bursary distribution.",
+    "promisesMade": [
+      "Repair 30 water points",
+      "Publish bursary recipients",
+      "School mentorship program"
+    ],
+    "achievements": [
+      "Repaired 18 water points",
+      "Started bursary publication pilot"
+    ],
+    "failedPromises": [
+      "Water point target is behind schedule"
+    ],
+    "billsSponsored": [
+      "Rural Water Maintenance Motion"
+    ],
+    "projectsCompleted": 6,
+    "comments": [
+      "Water repairs are visible.",
+      "Bursary lists should include selection criteria."
+    ],
+    "sources": [
+      "Water board records",
+      "CDF bursary register",
+      "School attendance program brief"
+    ]
+  },
+  {
+    "id": "POL-011",
+    "name": "Samuel Mwenda",
+    "county": "Tharaka Nithi",
+    "constituency": "Chuka/Igambang'ombe",
+    "party": "Green Growth Movement",
+    "position": "Senator",
+    "popularity": 69,
+    "approval": 54,
+    "education": [
+      "BSc Agriculture",
+      "Certificate in Climate Finance"
+    ],
+    "previousPositions": [
+      "Agricultural Extension Officer",
+      "Cooperative Manager"
+    ],
+    "biography": "Samuel Mwenda focuses on climate-smart agriculture, cooperative finance, and oversight of county farm inputs.",
+    "promisesMade": [
+      "Input subsidy audit",
+      "Climate-smart extension teams",
+      "Cooperative finance clinics"
+    ],
+    "achievements": [
+      "Held county input audit hearing",
+      "Supported cooperative clinics"
+    ],
+    "failedPromises": [
+      "Extension team coverage remains limited"
+    ],
+    "billsSponsored": [
+      "Climate-Smart Agriculture Extension Motion"
+    ],
+    "projectsCompleted": 4,
+    "comments": [
+      "Useful agriculture oversight.",
+      "Needs broader reach beyond central wards."
+    ],
+    "sources": [
+      "Senate agriculture committee",
+      "Cooperative registry",
+      "County agriculture plan"
+    ]
+  },
+  {
+    "id": "POL-012",
+    "name": "Rebecca Muthoni",
+    "county": "Nyeri",
+    "constituency": "Mathira",
+    "party": "Enterprise Kenya Party",
+    "position": "Member of Parliament",
+    "popularity": 72,
+    "approval": 56,
+    "education": [
+      "LLM Human Rights",
+      "LLB University of Nairobi"
+    ],
+    "previousPositions": [
+      "Legal Aid Director",
+      "County Land Board Member"
+    ],
+    "biography": "Rebecca Muthoni works on land records transparency, legal aid, and school infrastructure improvements.",
+    "promisesMade": [
+      "Land helpdesk clinics",
+      "Upgrade school laboratories",
+      "Legal aid outreach"
+    ],
+    "achievements": [
+      "Held 12 legal aid clinics",
+      "Funded three school lab renovations"
+    ],
+    "failedPromises": [
+      "Land records digitization depends on national agency timelines"
+    ],
+    "billsSponsored": [
+      "Community Legal Aid Access Bill"
+    ],
+    "projectsCompleted": 7,
+    "comments": [
+      "Legal clinics are practical.",
+      "Land digitization updates need clarity."
+    ],
+    "sources": [
+      "Legal aid clinic reports",
+      "CDF infrastructure list",
+      "Land registry coordination notes"
+    ]
+  },
+  {
+    "id": "POL-013",
+    "name": "Moses Limo",
+    "county": "Nandi",
+    "constituency": "Emgwen",
+    "party": "National Development Party",
+    "position": "Member of Parliament",
+    "popularity": 65,
+    "approval": 49,
+    "education": [
+      "BA Education",
+      "Diploma in Sports Management"
+    ],
+    "previousPositions": [
+      "Secondary School Principal",
+      "Athletics Club Patron"
+    ],
+    "biography": "Moses Limo focuses on school facilities, sports talent pipelines, and rural roads.",
+    "promisesMade": [
+      "Athletics training center",
+      "Upgrade science labs",
+      "Murram road maintenance plan"
+    ],
+    "achievements": [
+      "Completed four lab upgrades",
+      "Supported school sports kits"
+    ],
+    "failedPromises": [
+      "Training center land acquisition is unresolved"
+    ],
+    "billsSponsored": [
+      "Community Sports Talent Motion"
+    ],
+    "projectsCompleted": 5,
+    "comments": [
+      "Education background is useful.",
+      "Sports center promise needs a public timeline."
+    ],
+    "sources": [
+      "CDF education projects",
+      "Sports committee notes",
+      "Road maintenance schedule"
+    ]
+  },
+  {
+    "id": "POL-014",
+    "name": "Sarah Mwangangi",
+    "county": "Machakos",
+    "constituency": "Kathiani",
+    "party": "Civic Reform Alliance",
+    "position": "Governor",
+    "popularity": 86,
+    "approval": 67,
+    "education": [
+      "MSc Urban Planning",
+      "BA Geography"
+    ],
+    "previousPositions": [
+      "County Roads Executive",
+      "Urban Planner"
+    ],
+    "biography": "Sarah Mwangangi leads county service delivery reforms, peri-urban planning, and participatory budgeting forums.",
+    "promisesMade": [
+      "Participatory budget portal",
+      "Upgrade county roads",
+      "Digitize land rates"
+    ],
+    "achievements": [
+      "Launched budget portal",
+      "Completed 42 km of road grading",
+      "Improved land rates collection"
+    ],
+    "failedPromises": [
+      "Some public forums have low attendance"
+    ],
+    "billsSponsored": [
+      "Participatory Budgeting Regulations"
+    ],
+    "projectsCompleted": 18,
+    "comments": [
+      "Budget portal helps residents track priorities.",
+      "Forum outreach should include more villages."
+    ],
+    "sources": [
+      "County budget portal",
+      "Roads department report",
+      "Revenue performance brief"
+    ]
+  },
+  {
+    "id": "POL-015",
+    "name": "Abdi Noor",
+    "county": "Wajir",
+    "constituency": "Wajir East",
+    "party": "Frontier Equity Party",
+    "position": "Member of Parliament",
+    "popularity": 62,
+    "approval": 48,
+    "education": [
+      "BA Development Studies",
+      "Certificate in Peacebuilding"
+    ],
+    "previousPositions": [
+      "Peace Committee Coordinator",
+      "Relief Logistics Officer"
+    ],
+    "biography": "Abdi Noor focuses on water access, peacebuilding, drought relief oversight, and school feeding programs.",
+    "promisesMade": [
+      "Transparent drought relief lists",
+      "Repair boreholes",
+      "Support school feeding"
+    ],
+    "achievements": [
+      "Supported borehole repairs in four locations",
+      "Raised relief transparency questions"
+    ],
+    "failedPromises": [
+      "Relief beneficiary data publication remains incomplete"
+    ],
+    "billsSponsored": [
+      "Drought Relief Accountability Motion"
+    ],
+    "projectsCompleted": 4,
+    "comments": [
+      "Water work is appreciated.",
+      "Relief data should be more complete."
+    ],
+    "sources": [
+      "Borehole repair logs",
+      "Relief committee notes",
+      "School feeding program summaries"
+    ]
+  },
+  {
+    "id": "POL-016",
+    "name": "Caroline Jepchirchir",
+    "county": "Kericho",
+    "constituency": "Ainamoi",
+    "party": "Green Growth Movement",
+    "position": "Women Representative",
+    "popularity": 70,
+    "approval": 60,
+    "education": [
+      "BSc Nursing",
+      "Diploma in Gender Studies"
+    ],
+    "previousPositions": [
+      "Nurse",
+      "Gender Desk Coordinator"
+    ],
+    "biography": "Caroline Jepchirchir advocates for maternal health, girls' retention, and women-led agribusiness groups.",
+    "promisesMade": [
+      "Maternal referral fund",
+      "Girls mentorship network",
+      "Women tea value-addition grants"
+    ],
+    "achievements": [
+      "Launched mentorship network",
+      "Supported maternal referral pilot"
+    ],
+    "failedPromises": [
+      "Grant evaluation reports are delayed"
+    ],
+    "billsSponsored": [
+      "Rural Maternal Referral Motion"
+    ],
+    "projectsCompleted": 6,
+    "comments": [
+      "Mentorship network is visible in schools.",
+      "Grant reporting needs better timelines."
+    ],
+    "sources": [
+      "NGAAF activity report",
+      "County health records",
+      "School mentorship registers"
+    ]
+  },
+  {
+    "id": "POL-017",
+    "name": "David Omondi",
+    "county": "Siaya",
+    "constituency": "Bondo",
+    "party": "People First Coalition",
+    "position": "Member of Parliament",
+    "popularity": 74,
+    "approval": 57,
+    "education": [
+      "PhD Education Policy",
+      "MEd Curriculum Studies"
+    ],
+    "previousPositions": [
+      "University Lecturer",
+      "Education Policy Consultant"
+    ],
+    "biography": "David Omondi focuses on education outcomes, lake economy livelihoods, and accountable bursary allocation.",
+    "promisesMade": [
+      "Merit-and-need bursary formula",
+      "Fish landing site upgrades",
+      "Teacher resource centers"
+    ],
+    "achievements": [
+      "Published bursary formula",
+      "Completed one landing site cold room"
+    ],
+    "failedPromises": [
+      "Teacher resource centers remain in planning"
+    ],
+    "billsSponsored": [
+      "Learning Outcomes Accountability Motion"
+    ],
+    "projectsCompleted": 6,
+    "comments": [
+      "Bursary formula is clearer than before.",
+      "Teacher resource plan needs funding details."
+    ],
+    "sources": [
+      "CDF bursary policy",
+      "Fisheries office report",
+      "Parliament education committee"
+    ]
+  },
+  {
+    "id": "POL-018",
+    "name": "Naomi Kilonzo",
+    "county": "Kitui",
+    "constituency": "Kitui Central",
+    "party": "Civic Reform Alliance",
+    "position": "Senator",
+    "popularity": 78,
+    "approval": 63,
+    "education": [
+      "MSc Water Resource Management",
+      "BSc Civil Engineering"
+    ],
+    "previousPositions": [
+      "Water Engineer",
+      "County Infrastructure Advisor"
+    ],
+    "biography": "Naomi Kilonzo specializes in water infrastructure oversight, dryland resilience, and contractor performance monitoring.",
+    "promisesMade": [
+      "Water project audit",
+      "Contractor performance dashboard",
+      "Sand dam maintenance plan"
+    ],
+    "achievements": [
+      "Published water audit questions",
+      "Piloted contractor dashboard"
+    ],
+    "failedPromises": [
+      "Sand dam maintenance funding remains uncertain"
+    ],
+    "billsSponsored": [
+      "Water Infrastructure Maintenance Bill"
+    ],
+    "projectsCompleted": 5,
+    "comments": [
+      "Technical oversight is strong.",
+      "Maintenance funding needs a practical plan."
+    ],
+    "sources": [
+      "Senate water committee",
+      "County water audit",
+      "Contractor performance tracker"
+    ]
+  },
+  {
+    "id": "POL-019",
+    "name": "Elias Mutua",
+    "county": "Kajiado",
+    "constituency": "Kajiado North",
+    "party": "Enterprise Kenya Party",
+    "position": "Member of Parliament",
+    "popularity": 68,
+    "approval": 53,
+    "education": [
+      "BA Urban Studies",
+      "Certificate in Land Governance"
+    ],
+    "previousPositions": [
+      "Town Planner",
+      "Land Mediation Panelist"
+    ],
+    "biography": "Elias Mutua focuses on peri-urban planning, land mediation, school expansion, and transport safety.",
+    "promisesMade": [
+      "Land mediation clinics",
+      "School expansion plan",
+      "Pedestrian safety upgrades"
+    ],
+    "achievements": [
+      "Held land clinics",
+      "Funded two school expansions"
+    ],
+    "failedPromises": [
+      "Pedestrian upgrades delayed by road agency coordination"
+    ],
+    "billsSponsored": [
+      "Peri-Urban Planning Motion"
+    ],
+    "projectsCompleted": 5,
+    "comments": [
+      "Land clinics reduce disputes.",
+      "Road safety work needs urgency."
+    ],
+    "sources": [
+      "Land mediation records",
+      "CDF school projects",
+      "Road safety agency correspondence"
+    ]
+  },
+  {
+    "id": "POL-020",
+    "name": "Joyce Anyango",
+    "county": "Busia",
+    "constituency": "Matayos",
+    "party": "People First Coalition",
+    "position": "Governor",
+    "popularity": 80,
+    "approval": 65,
+    "education": [
+      "MPA Public Administration",
+      "BA Community Development"
+    ],
+    "previousPositions": [
+      "County Trade Executive",
+      "Border Market Program Lead"
+    ],
+    "biography": "Joyce Anyango works on border trade efficiency, health facilities, market infrastructure, and citizen budget participation.",
+    "promisesMade": [
+      "Border market modernization",
+      "Health facility upgrades",
+      "Citizen budget caravans"
+    ],
+    "achievements": [
+      "Modernized two markets",
+      "Upgraded three health facilities",
+      "Held budget caravans in five sub-counties"
+    ],
+    "failedPromises": [
+      "Market waste management service is inconsistent"
+    ],
+    "billsSponsored": [
+      "County Market Management Regulations"
+    ],
+    "projectsCompleted": 15,
+    "comments": [
+      "Markets are more organized.",
+      "Waste service at markets needs reliability."
+    ],
+    "sources": [
+      "County trade report",
+      "Health facility inspection log",
+      "Budget participation record"
+    ]
+  }
+]
